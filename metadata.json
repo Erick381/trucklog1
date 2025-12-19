@@ -1,0 +1,7 @@
+{
+  "name": "TruckLog - Gestão de Frotas",
+  "description": "Aplicativo completo para gestão de despesas e abastecimento de frotas, com interfaces dedicadas para motoristas e administradores.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
